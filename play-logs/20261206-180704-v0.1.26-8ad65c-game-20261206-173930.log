@@ -1,0 +1,20 @@
+# Innovation game log — started 2026-12-06 18:38:36
+New game: seed=125515, seats=Human,Greedy
+P1 melds A1 Sailing(Green)
+P2 melds A1 The Wheel(Green)
+[state] SVYBAgEAAQEA/gMfAAoAAQIGCAQKDQMOCRMSDxcRFhAVGAkhIhwfHRseIBoJKCojJiQlLCkrCS82MDI1My0uNAlAPDk/Nzg7Oj0JRElBRkNHSkVICU1LU1FMUk5UUAleVVxaWF1ZV1sKZmhlYWBjX2dkYgEHAAAAAAAAAAABAAsAAAAAAAEFAAAAAAAAAAABAAwAAAAAAA==
+— P1 action (DrawAction, turn 1, 1 left)
+P1 draws A1 Agriculture(Yellow) (hand=2)
+[state] SVYBAgEBAgIA/gMfAAkBAgYIBAoNAw4JExIPFxEWEBUYCSEiHB8dGx4gGgkoKiMmJCUsKSsJLzYwMjUzLS40CUA8OT83ODs6PQlESUFGQ0dKRUgJTUtTUUxSTlRQCV5VXFpYXVlXWwpmaGVhYGNfZ2RiAgcAAAAAAAAAAAABAAsAAAAAAAEFAAAAAAAAAAABAAwAAAAAAA==
+— P2 action (DogmaAction, turn 2, 2 left)
+Dogma: P2 activates A1 The Wheel(Green) (featured Castle)
+Effect 1 (share/non-demand) — Castle counts (frozen): P1=0, P2=3; targets: P2
+  → handler DrawHandler on P2
+P2 draws A1 Archery(Red) (hand=2)
+P2 draws A1 City States(Purple) (hand=3)
+    = progressed
+— P2 action (MeldAction, turn 2, 1 left)
+P2 melds A1 Domestication(Yellow)
+[state] SVYBAgEAAgMA/gMfAAcGCAQKDQMOCRMSDxcRFhAVGAkhIhwfHRseIBoJKCojJiQlLCkrCS82MDI1My0uNAlAPDk/Nzg7Oj0JRElBRkNHSkVICU1LU1FMUk5UUAleVVxaWF1ZV1sKZmhlYWBjX2dkYgIHAAAAAAAAAAAAAQALAAAAAAACAQIBAAUAAAAAAAABAAwAAAAAAA==
+— P1 action (MeldAction, turn 3, 2 left)
+P1 melds A1 Metalworking(Red)
